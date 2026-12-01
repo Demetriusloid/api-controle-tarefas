@@ -1,0 +1,6 @@
+{
+  "name": "API Controle de Tarefas",
+  "type": "collection",
+  "version": "1.0.0",
+  "ignore": ["node_modules", ".git"]
+}

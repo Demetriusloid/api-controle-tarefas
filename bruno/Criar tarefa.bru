@@ -1,0 +1,20 @@
+meta {
+  name: Criar tarefa
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/tarefas
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "titulo": "Organizar apresentação",
+    "responsavel": "Ana Silva",
+    "dataPrevistaConclusao": "2026-12-15",
+    "situacao": "PENDENTE"
+  }
+}
